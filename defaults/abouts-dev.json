@@ -20,11 +20,11 @@
         }
     },
     {
-        "x_url": "https://cedar.openmadrigal.org/hapi",
-        "id": "Madrigal",
-        "title": "Madrigal (dev)",
-        "contact": "Katherine Cariglia",
-        "contactID": "cariglia@mit.edu",
+        "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
+        "id": "PSWS",
+        "title": "PSWS (dev)",
+        "contact": "Bob Weigel",
+        "contactID": "rweigel@gmu.edu",
         "x_SPASE": {
             "PersonID": "spase://SMWG/Person/UNKNOWN",
             "RepositoryID": "spase://SMWG/Repository/UNKNOWN"

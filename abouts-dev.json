@@ -18,15 +18,15 @@
         "parameters": "SML"
       }
     },
-    "x_LastUpdateAttempt": "2026-11-30T16:05:16Z",
+    "x_LastUpdateAttempt": "2026-12-01T14:35:33Z",
     "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
   },
   {
-    "x_url": "https://cedar.openmadrigal.org/hapi",
-    "id": "Madrigal",
-    "title": "Madrigal-HAPI Server",
-    "contact": "K Cariglia",
-    "contactID": "haystack-madrigal-admin@mit.edu",
+    "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
+    "id": "PSWS",
+    "title": "PSWS HAPI Server",
+    "contact": "wdengelke@retiree.ua.edu",
+    "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
@@ -36,9 +36,31 @@
       "code": 1200,
       "message": "OK"
     },
-    "citation": "https://cedar.openmadrigal.org",
-    "description": "Madrigal-HAPI server",
-    "x_LastUpdateAttempt": "2026-11-30T16:05:17Z"
+    "x_LastUpdateAttempt": "2026-12-01T14:35:33Z",
+    "x_LastChange": "2026-12-01T14:35:33Z",
+    "x_LastChangeDiff": {
+      "values_changed": {
+        "root": {
+          "new_value": {
+            "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
+            "id": "PSWS",
+            "title": "PSWS HAPI Server",
+            "contact": "wdengelke@retiree.ua.edu",
+            "contactID": "rweigel@gmu.edu",
+            "x_SPASE": {
+              "PersonID": "spase://SMWG/Person/UNKNOWN",
+              "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
+            },
+            "HAPI": "3.3",
+            "status": {
+              "code": 1200,
+              "message": "OK"
+            }
+          },
+          "old_value": {}
+        }
+      }
+    }
   },
   {
     "x_url": "https://pds-ppi.igpp.ucla.edu/hapi",
@@ -55,7 +77,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-11-30T16:05:17Z"
+    "x_LastUpdateAttempt": "2026-12-01T14:35:41Z"
   },
   {
     "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -73,7 +95,7 @@
       "message": "OK"
     },
     "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
-    "x_LastUpdateAttempt": "2026-11-30T16:05:17Z"
+    "x_LastUpdateAttempt": "2026-12-01T14:35:41Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -94,7 +116,7 @@
     "x_hapi_home": "/tmp/hapi-server/",
     "x_modificationDate": "2026-03-30T17:08:04.921Z",
     "x_buildTime": "2026-10-14T16:38:25Z",
-    "x_LastUpdateAttempt": "2026-11-30T16:05:17Z"
+    "x_LastUpdateAttempt": "2026-12-01T14:35:42Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -115,6 +137,6 @@
     },
     "x_modificationDate": "2026-10-08T11:28:30.461Z",
     "x_buildTime": "2026-11-10T17:51:08Z",
-    "x_LastUpdateAttempt": "2026-11-30T16:05:17Z"
+    "x_LastUpdateAttempt": "2026-12-01T14:35:42Z"
   }
 ]

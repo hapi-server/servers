@@ -18,7 +18,7 @@
         "parameters": "SML"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-05T16:05:24Z",
+    "x_LastUpdateAttempt": "2026-12-06T16:05:23Z",
     "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
   },
   {
@@ -36,7 +36,8 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-05T16:05:24Z"
+    "x_LastUpdateAttempt": "2026-12-06T16:05:27Z",
+    "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))"
   },
   {
     "x_url": "https://pds-ppi.igpp.ucla.edu/hapi",
@@ -53,7 +54,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-05T16:05:25Z"
+    "x_LastUpdateAttempt": "2026-12-06T16:05:27Z"
   },
   {
     "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -71,7 +72,7 @@
       "message": "OK"
     },
     "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
-    "x_LastUpdateAttempt": "2026-12-05T16:05:25Z"
+    "x_LastUpdateAttempt": "2026-12-06T16:05:27Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -92,7 +93,7 @@
     "x_hapi_home": "/tmp/hapi-server/",
     "x_modificationDate": "2026-03-30T17:08:04.921Z",
     "x_buildTime": "2026-10-14T16:38:25Z",
-    "x_LastUpdateAttempt": "2026-12-05T16:05:25Z"
+    "x_LastUpdateAttempt": "2026-12-06T16:05:27Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -113,6 +114,6 @@
     },
     "x_modificationDate": "2026-10-08T11:28:30.461Z",
     "x_buildTime": "2026-11-10T17:51:08Z",
-    "x_LastUpdateAttempt": "2026-12-05T16:05:25Z"
+    "x_LastUpdateAttempt": "2026-12-06T16:05:27Z"
   }
 ]

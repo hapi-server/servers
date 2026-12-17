@@ -1,36 +1,43 @@
 [
   {
-    "x_url": "https://imag-data-staging.bgs.ac.uk/GIN_V1/hapi",
-    "id": "INTERMAGNET",
-    "title": "INTERMAGNET HAPI server",
-    "contact": "e_ginman@bgs.ac.uk",
-    "contactID": "e_ginman@bgs.ac.uk",
-    "HAPI": "3.1",
-    "status": {
-      "code": 1200,
-      "message": "ok"
+    "x_url": "https://supermag.jhuapl.edu/hapi",
+    "id": "SuperMAG",
+    "title": "SuperMAG (dev version)",
+    "contact": "Sandy Antunes",
+    "contactID": "Sandy.Antunes@jhuapl.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Sandy.Antunes",
+      "RepositoryID": "spase://SMWG/Repository/JHU_APL"
     },
-    "description": "This HAPI server provides datasets with IDs in the form IAGACode/DataType/Cadence/Components. IAGACode is the three-letter IAGA code (https://iaga-vobs.org/) for the observatory. DataType is one of: 'adjusted', 'definitive', 'quasi-def', 'reported' (https://tech-man.intermagnet.org/stable/appendices/terminology.html) or 'best-avail' for the best available data. See https://imag-data.bgs.ac.uk/GIN_V1/index.jsp#best_avail for a discussion of what 'best-avail' implies. Cadence is an ISO8601 duration. This server only offers minute ('PT1M') and second ('PT1S') cadence data. Components is one of: 'xyzf', 'hdzf', 'diff' (https://intermagnet.org/faq/10.geomagnetic-comp.html) or 'native' to use the components that the data provider sent the data in.",
-    "citation": "https://intermagnet.org/data_conditions.html",
-    "x_warnings": [
-      "Some institutes choose to embargo their data for a short time. For more information see https://imag-data.bgs.ac.uk/GIN_V1/index.jsp#embargo_data_plots"
-    ],
-    "x_LastUpdateAttempt": "2026-06-03T15:05:56Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='imag-data-staging.bgs.ac.uk', port=443): Max retries exceeded with url: /GIN_V1/hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='imag-data-staging.bgs.ac.uk', port=443) at 0x7fd079d51f30>, 'Connection to imag-data-staging.bgs.ac.uk timed out. (connect timeout=10)'))"
+    "dataTest": {
+      "name": "Ping Test",
+      "query": {
+        "dataset": "indices_all",
+        "start": "2018-01-18T00:00Z",
+        "stop": "2018-01-19T00:00Z",
+        "parameters": "SML"
+      }
+    },
+    "x_LastUpdateAttempt": "2026-12-17T16:06:38Z",
+    "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
   },
   {
-    "x_url": "https://jfaden.net/HapiServerDemo/hapi",
-    "id": "Jeremy-Demo-Server",
-    "title": "Demo Server",
-    "contact": "Jeremy Faden <faden@cottagesystems.com>",
-    "contactID": "faden@cottagesystems.com",
-    "HAPI": "3.2",
+    "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
+    "id": "PSWS",
+    "title": "PSWS HAPI Server",
+    "contact": "wdengelke@retiree.ua.edu",
+    "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/UNKNOWN",
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
+    },
+    "HAPI": "3.3",
     "status": {
       "code": 1200,
       "message": "OK"
     },
-    "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
-    "x_LastUpdateAttempt": "2026-06-03T15:05:57Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:41Z",
+    "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))"
   },
   {
     "x_url": "https://pds-ppi.igpp.ucla.edu/hapi",
@@ -38,26 +45,34 @@
     "title": "HAPI PPI Data and Metadata",
     "contact": "pds_operator@igpp.ucla.edu",
     "contactID": "imoon@igpp.ucla.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/UNKNOWN",
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
+    },
     "HAPI": "3.1",
     "status": {
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:57Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
-    "x_url": "https://staging.viresdisc.vires.services/hapi",
-    "id": "VirES-for-Swarm-DISC",
-    "title": "VirES for Swarm",
-    "contact": "feedback@vires.services",
-    "contactID": "feedback@vires.services",
-    "HAPI": "3.0",
+    "x_url": "https://jfaden.net/HapiServerDemo/hapi",
+    "id": "Jeremy-Demo-Server",
+    "title": "Demo Server",
+    "contact": "Jeremy Faden <faden@cottagesystems.com>",
+    "contactID": "faden@cottagesystems.com",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/UNKNOWN",
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
+    },
+    "HAPI": "3.2",
     "status": {
       "code": 1200,
       "message": "OK"
     },
-    "description": "Web API for the ESA Swarm mission products.",
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -65,6 +80,10 @@
     "title": "Cluster Science Archive - Jeremy",
     "contact": "https://www.cosmos.esa.int/web/csa/cluster-helpdesk",
     "contactID": "faden@cottagesystems.org",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/UNKNOWN",
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
+    },
     "HAPI": "3.2",
     "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
     "status": {
@@ -73,24 +92,28 @@
     },
     "x_hapi_home": "/tmp/hapi-server/",
     "x_modificationDate": "2026-03-30T17:08:04.921Z",
-    "x_buildTime": "2026-03-30T09:11",
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_buildTime": "2026-10-14T16:38:25Z",
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
-    "id": "cdaweb-dev",
-    "title": "CDAWeb HAPI Server Jeremy",
+    "id": "CDAWeb",
+    "title": "CDAWeb HAPI Server",
     "contact": "Jeremy Faden <faden@cottagesystems.com>",
     "contactID": "faden@cottagesystems.org",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/UNKNOWN",
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
+    },
     "HAPI": "3.2",
     "description": "CDF data sets from CDAWeb.",
-    "x_server_version": "2025-07-10T13:37",
+    "x_server_version": "2026-08-13T10:15",
     "status": {
       "code": 1200,
       "message": "OK request successful"
     },
-    "x_modificationDate": "2026-03-30T17:09:41.230Z",
-    "x_buildTime": "2026-03-30T09:11",
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_modificationDate": "2026-10-08T11:28:30.461Z",
+    "x_buildTime": "2026-11-10T17:51:08Z",
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   }
 ]

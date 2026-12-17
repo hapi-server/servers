@@ -2,6 +2,10 @@
   {
     "x_url": "https://hapi-server.org/servers-dev/URLWatcher/hapi",
     "id": "URLWatcher",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "title": "Serve URLWatcher data from https://hapi-server.org/urlwatcher",
     "HAPI": "3.1",
     "contact": "rweigel@gmu.edu",
@@ -9,7 +13,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.0/hapi",
@@ -18,6 +22,10 @@
     "description": "Server for testing clients on HAPI 2.0 features",
     "contact": "Bob Weigel",
     "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "dataTest": {
       "name": "Ping Test",
       "query": {
@@ -27,7 +35,7 @@
         "parameters": "scalar"
       }
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z",
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about"
   },
   {
@@ -37,6 +45,10 @@
     "description": "Server for testing clients with HAPI 2.1 additions",
     "contact": "Bob Weigel",
     "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "dataTest": {
       "name": "Ping Test",
       "query": {
@@ -46,7 +58,7 @@
         "parameters": "vectorstring"
       }
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z",
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about"
   },
   {
@@ -56,6 +68,10 @@
     "description": "Server for testing clients with HAPI 3.0 additions",
     "contact": "rweigel@gmu.edu",
     "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "dataTest": {
       "name": "Ping Test",
       "query": {
@@ -70,7 +86,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -79,6 +95,10 @@
     "description": "Server for testing clients with HAPI 3.1 additions",
     "contact": "rweigel@gmu.edu",
     "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "dataTest": {
       "name": "Ping Test",
       "query": {
@@ -93,7 +113,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -102,6 +122,10 @@
     "description": "Server for testing clients with HAPI 3.2 additions",
     "contact": "rweigel@gmu.edu",
     "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "dataTest": {
       "name": "Ping Test",
       "query": {
@@ -116,15 +140,19 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
     "id": "TestData3.3",
     "title": "Server using HAPI 3.3 additions",
-    "description": "Server for testing clients with HAPI 3.3 additions",
+    "description": "A test data server that has datasets that use new features in HAPI 3.3",
     "contact": "rweigel@gmu.edu",
     "contactID": "rweigel@gmu.edu",
+    "x_SPASE": {
+      "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
+      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+    },
     "dataTest": {
       "name": "Ping Test",
       "query": {
@@ -135,7 +163,7 @@
       }
     },
     "HAPI": "3.3",
-    "serverCitation": "DOI",
+    "serverCitation": "https://doi.org/10.1186/1742-9994-10-80",
     "note": [
       "note 1",
       "note 2"
@@ -148,6 +176,6 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-06-03T15:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-17T16:06:42Z"
   }
 ]

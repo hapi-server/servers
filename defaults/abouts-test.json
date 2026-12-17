@@ -4,7 +4,7 @@
     "id": "URLWatcher",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     }
   },
   {
@@ -16,7 +16,7 @@
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "dataTest": {
       "name": "Ping Test",
@@ -37,7 +37,7 @@
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "dataTest": {
       "name": "Ping Test",
@@ -58,7 +58,7 @@
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "dataTest": {
       "name": "Ping Test",
@@ -79,7 +79,7 @@
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "dataTest": {
       "name": "Ping Test",
@@ -100,7 +100,7 @@
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "dataTest": {
       "name": "Ping Test",
@@ -121,7 +121,7 @@
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
-      "RepositoryID": "spase://SMWG/Person/Repository/UNKNOWN"
+      "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "dataTest": {
       "name": "Ping Test",

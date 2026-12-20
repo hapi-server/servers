@@ -13,8 +13,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:07:01Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='hapi-server.org', port=443): Max retries exceeded with url: /servers-dev/URLWatcher/hapi/about (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='hapi-server.org', port=443): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.0/hapi",
@@ -36,8 +35,8 @@
         "parameters": "scalar"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:07:45Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='hapi-server.org', port=80): Max retries exceeded with url: /servers/TestData2.0/hapi/about (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='hapi-server.org', port=80): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.1/hapi",
@@ -59,8 +58,8 @@
         "parameters": "vectorstring"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:08:28Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='hapi-server.org', port=80): Max retries exceeded with url: /servers/TestData2.1/hapi/about (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='hapi-server.org', port=80): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.0/hapi",
@@ -87,8 +86,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:09:12Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='hapi-server.org', port=80): Max retries exceeded with url: /servers/TestData3.0/hapi/about (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='hapi-server.org', port=80): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -115,8 +113,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:09:56Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='hapi-server.org', port=80): Max retries exceeded with url: /servers/TestData3.1/hapi/about (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='hapi-server.org', port=80): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -143,8 +140,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:10:39Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='hapi-server.org', port=80): Max retries exceeded with url: /servers/TestData3.2/hapi/about (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='hapi-server.org', port=80): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
@@ -180,7 +176,6 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-19T16:11:23Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='hapi-server.org', port=80): Max retries exceeded with url: /servers/TestData3.3/hapi/about (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='hapi-server.org', port=80): Read timed out. (read timeout=10)\"))"
+    "x_LastUpdateAttempt": "2026-12-20T16:05:49Z"
   }
 ]

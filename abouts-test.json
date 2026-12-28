@@ -13,8 +13,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='hapi-server.org', port=443): Max retries exceeded with url: /servers-dev/URLWatcher/hapi/about (Caused by ResponseError('too many 503 error responses'))"
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.0/hapi",
@@ -36,7 +35,7 @@
         "parameters": "scalar"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z",
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about"
   },
   {
@@ -59,7 +58,7 @@
         "parameters": "vectorstring"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z",
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about"
   },
   {
@@ -87,7 +86,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z"
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -114,7 +113,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z"
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -141,7 +140,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z"
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
@@ -177,6 +176,6 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-27T16:07:34Z"
+    "x_LastUpdateAttempt": "2026-12-28T16:06:50Z"
   }
 ]

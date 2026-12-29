@@ -22,14 +22,14 @@ or
 
 # Generation Steps
 
-The same steps apply to the dev and test lists.
+The same steps apply to the `abouts-dev` and `abouts-test`.
 
 1. For each server in `./defaults/abouts.json`, request its `/about` response.
 2. If `/about` succeeds, replace the cached entry in `data/tmp/abouts-cache.json` in full. If a request fails, use the cached response, if any, and record the error.
 3. Start with the current defaults, then apply the cached `/about` response, if any. A supplied field replaces the entire default value, even if it is `null`. An omitted field keeps its default value.
 4. Use the previous generated record only to detect changes. Write the resulting list to `./abouts.json` (or the corresponding dev or test file) and to the generator's `data/` directory.
 
-# `x_URLWatcher` additions
+## `x_URLWatcher` additions
 
 Many of the default `/about` responses in `defaults/` include `x_URLWatcher`, which indicate [URLWatcher](https://github.com/rweigel/urlwatcher) tests to run.
 
@@ -39,7 +39,7 @@ The `x_URLWatcher` field is omitted from `abouts.json` if it is not present afte
 
 The `urlwatcher` generator creates the standard `landing` and `catalog` tests in a separate config file.
 
-# `x_SPASE` additions
+## `x_SPASE` additions
 
 If `x_SPASE` is absent after merging, the `abouts` generator adds `UNKNOWN` SPASE person and repository IDs before writing `abouts.json`. Unlike the URLWatcher fallback, these values appear in `abouts.json` itself.
 

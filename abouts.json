@@ -18,8 +18,48 @@
         "parameters": "BGSEc"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:26:52Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443) at 0x108ce6210>, 'Connection to cdaweb.gsfc.nasa.gov timed out. (connect timeout=10)'))"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://cdaweb.gsfc.nasa.gov/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://cdaweb.gsfc.nasa.gov/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:45:54Z",
+    "x_LastUpdateError": "HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443) at 0x10292e350>, 'Connection to cdaweb.gsfc.nasa.gov timed out. (connect timeout=10)'))",
+    "x_LastChange": "2026-12-29T22:45:56Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "http://hapi-server.org/servers/SSCWeb/hapi",
@@ -40,33 +80,114 @@
         "parameters": "X_GSE,Y_GSE,Z_GSE"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:26:55Z",
-    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/SSCWeb/hapi/about"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "http://hapi-server.org/servers/SSCWeb/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "http://hapi-server.org/servers/SSCWeb/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:45:56Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/SSCWeb/hapi/about",
+    "x_LastChange": "2026-12-29T22:45:56Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://cedar.openmadrigal.org/hapi",
     "id": "Madrigal",
     "title": "Madrigal-HAPI Server",
-    "contact": "Katherine Cariglia",
+    "contact": "K Cariglia",
     "contactID": "haystack-madrigal-admin@mit.edu",
     "x_SPASE": {
-      "PersonID": "spase://SMWG/Person/Katherine.Cariglia",
-      "RepositoryID": "spase://HamSCI/Repository/Madrigal"
+      "PersonID": "spase://SMWG/Person/Katherine.Cariglia"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:00Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='cedar.openmadrigal.org', port=443): Max retries exceeded with url: /hapi/about (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='cedar.openmadrigal.org', port=443): Read timed out. (read timeout=10)\"))",
-    "x_LastChange": "2026-12-29T19:28:00Z",
+    "HAPI": "3.3",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "citation": "https://cedar.openmadrigal.org",
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://cedar.openmadrigal.org/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://cedar.openmadrigal.org/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:13Z",
+    "x_LastChange": "2026-12-29T22:46:13Z",
     "x_LastChangeDiff": {
-      "dictionary_item_removed": [
+      "dictionary_item_added": [
         "root['HAPI']",
         "root['status']",
         "root['citation']",
-        "root['description']"
+        "root['x_URLWatcher']"
+      ],
+      "dictionary_item_removed": [
+        "root['x_SPASE']['RepositoryID']"
       ],
       "values_changed": {
         "root['contact']": {
-          "new_value": "Katherine Cariglia",
-          "old_value": "K Cariglia"
+          "new_value": "K Cariglia",
+          "old_value": "Katherine Cariglia"
         }
       }
     }
@@ -90,8 +211,48 @@
         "parameters": "ace_r"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:02Z",
-    "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://amda.irap.omp.eu/service/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://amda.irap.omp.eu/service/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:13Z",
+    "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)",
+    "x_LastChange": "2026-12-29T22:46:13Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://csatools.esac.esa.int/HapiServer/hapi",
@@ -120,7 +281,47 @@
       "message": "OK request successful"
     },
     "x_buildTime": "2024-03-12T07:42:00",
-    "x_LastUpdateAttempt": "2026-12-29T19:28:03Z"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://csatools.esac.esa.int/HapiServer/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://csatools.esac.esa.int/HapiServer/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:14Z",
+    "x_LastChange": "2026-12-29T22:46:14Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://iswa.gsfc.nasa.gov/hapi",
@@ -132,8 +333,48 @@
       "PersonID": "spase://SMWG/Person/Richard.E.Mullinix",
       "RepositoryID": "spase://SMWG/Repository/HAPI/CCMC_ISWA"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:03Z",
-    "x_LastUpdateError": "404 Client Error: Not Found for url: https://iswa.gsfc.nasa.gov/hapi/about"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://iswa.gsfc.nasa.gov/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://iswa.gsfc.nasa.gov/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:14Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: https://iswa.gsfc.nasa.gov/hapi/about",
+    "x_LastChange": "2026-12-29T22:46:14Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://vires.services/hapi",
@@ -160,7 +401,47 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:04Z"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://vires.services/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://vires.services/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:15Z",
+    "x_LastChange": "2026-12-29T22:46:15Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi",
@@ -191,7 +472,47 @@
       "code": 1200,
       "message": "ok"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:05Z"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:16Z",
+    "x_LastChange": "2026-12-29T22:46:16Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://api.phys.ucalgary.ca/hapi",
@@ -208,7 +529,47 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:05Z"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://api.phys.ucalgary.ca/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://api.phys.ucalgary.ca/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:16Z",
+    "x_LastChange": "2026-12-29T22:46:16Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://www.ncei.noaa.gov/cloud-access/space-weather-portal/api/v1/hapi",
@@ -225,7 +586,47 @@
       "message": "OK"
     },
     "description": "Space weather data from NOAA platforms.",
-    "x_LastUpdateAttempt": "2026-12-29T19:28:06Z"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://www.ncei.noaa.gov/cloud-access/space-weather-portal/api/v1/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://www.ncei.noaa.gov/cloud-access/space-weather-portal/api/v1/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:16Z",
+    "x_LastChange": "2026-12-29T22:46:16Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://wdcapi.bgs.ac.uk/hapi",
@@ -251,11 +652,45 @@
       "message": "OK"
     },
     "description": "Web API for the WDC at Edinburgh datasets. Data is offered at cadences of: minute, hour, day, month and year. K-index data is also available. Data are delivered on a best-quality basis, and converted on-the-fly to the requested orientation and file format. All data are definitive.",
-    "x_LastUpdateAttempt": "2026-12-29T19:28:06Z",
-    "x_LastChange": "2026-12-29T19:28:06Z",
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://wdcapi.bgs.ac.uk/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://wdcapi.bgs.ac.uk/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:17Z",
+    "x_LastChange": "2026-12-29T22:46:17Z",
     "x_LastChangeDiff": {
-      "dictionary_item_removed": [
-        "root['contactID']"
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
       ]
     }
   },
@@ -278,8 +713,48 @@
         "parameters": "mg_index"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:07Z",
-    "x_LastUpdateError": "404 Client Error: Not Found for url: https://lasp.colorado.edu/lisird/hapi/about"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://lasp.colorado.edu/lisird/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://lasp.colorado.edu/lisird/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:17Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: https://lasp.colorado.edu/lisird/hapi/about",
+    "x_LastChange": "2026-12-29T22:46:17Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://wdc.kugi.kyoto-u.ac.jp/hapi",
@@ -291,13 +766,52 @@
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/HAPI/WDC-Kyoto-HAPI"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:52Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='wdc.kugi.kyoto-u.ac.jp', port=443): Max retries exceeded with url: /hapi/about (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='wdc.kugi.kyoto-u.ac.jp', port=443): Read timed out. (read timeout=10)\"))",
-    "x_LastChange": "2026-12-29T19:28:52Z",
+    "HAPI": "3.3.1",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:19Z",
+    "x_LastChange": "2026-12-29T22:46:19Z",
     "x_LastChangeDiff": {
-      "dictionary_item_removed": [
+      "dictionary_item_added": [
         "root['HAPI']",
-        "root['status']"
+        "root['status']",
+        "root['x_URLWatcher']"
       ]
     }
   },
@@ -327,7 +841,47 @@
       "code": 1200,
       "message": "HAPI 1200: OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:53Z"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://hapi.spaceweather.knmi.nl/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://hapi.spaceweather.knmi.nl/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:20Z",
+    "x_LastChange": "2026-12-29T22:46:20Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
@@ -339,8 +893,48 @@
       "PersonID": "spase://SMWG/Person/Daniel.Garcia.Briseno",
       "RepositoryID": "spase://SMWG/Repository/SDAC"
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:53Z",
-    "x_LastUpdateError": "404 Client Error: Not Found for url: https://api.helioviewer.org/hapi/Helioviewer/hapi/about"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:20Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: https://api.helioviewer.org/hapi/Helioviewer/hapi/about",
+    "x_LastChange": "2026-12-29T22:46:20Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   },
   {
     "x_url": "https://planet.physics.uiowa.edu/das/das2Server/hapi",
@@ -361,7 +955,47 @@
         "parameters": "B_mag"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-29T19:28:54Z",
-    "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)"
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://planet.physics.uiowa.edu/das/das2Server/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://planet.physics.uiowa.edu/das/das2Server/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ],
+    "x_LastUpdateAttempt": "2026-12-29T22:46:20Z",
+    "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)",
+    "x_LastChange": "2026-12-29T22:46:20Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_added": [
+        "root['x_URLWatcher']"
+      ]
+    }
   }
 ]

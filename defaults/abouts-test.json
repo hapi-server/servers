@@ -5,7 +5,41 @@
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Robert.S.Weigel",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://hapi-server.org/servers-dev/URLWatcher/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://hapi-server.org/servers-dev/URLWatcher/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ]
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.0/hapi",
@@ -26,7 +60,48 @@
         "stop": "1970-01-01T00:00:40Z",
         "parameters": "scalar"
       }
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData2.0/hapi",
+        "interval": 300000,
+        "emailThreshold": 2,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000,
+          "bodyRegExp": [
+            "HAPI 2.0",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData2.0/hapi/data?id=dataset1&parameters=scalar&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
+        "interval": 300000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 4000,
+          "bodyRegExp": [
+            "1970-01-01T00:00:29.000Z",
+            ""
+          ]
+        }
+      }
+    ]
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.1/hapi",
@@ -47,7 +122,48 @@
         "stop": "1970-01-01T00:00:40Z",
         "parameters": "vectorstring"
       }
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData2.1/hapi",
+        "interval": 300000,
+        "emailThreshold": 2,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 4000,
+          "bodyRegExp": [
+            "HAPI 2.1",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData2.1/hapi/data?id=dataset1&parameters=vectorstring&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
+        "interval": 300000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 4000,
+          "bodyRegExp": [
+            "a,b,c",
+            ""
+          ]
+        }
+      }
+    ]
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.0/hapi",
@@ -68,7 +184,48 @@
         "stop": "1970-01-01T00:00:40Z",
         "parameters": "spectra_time_dependent_bins"
       }
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData3.0/hapi",
+        "interval": 300000,
+        "testName": "landing",
+        "emailThreshold": 2,
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000,
+          "bodyRegExp": [
+            "HAPI 3.0",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData3.0/hapi/data?id=dataset1&parameters=spectra_time_dependent_bins&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
+        "interval": 300000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000,
+          "bodyRegExp": [
+            "1970-01-01T00:00:10.000Z,0,",
+            ""
+          ]
+        }
+      }
+    ]
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -89,7 +246,48 @@
         "stop": "1970-01-01T00:00:40Z",
         "parameters": "unicodevector (A;α;☃;👍)"
       }
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData3.1/hapi",
+        "interval": 300000,
+        "testName": "landing",
+        "emailThreshold": 2,
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 4000,
+          "bodyRegExp": [
+            "HAPI 3.1",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData3.1/hapi/data?id=dataset1&parameters=unicodescalar-1-byte&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
+        "interval": 300000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000,
+          "bodyRegExp": [
+            "1970-01-01T00:00:10.000Z,A",
+            ""
+          ]
+        }
+      }
+    ]
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -110,7 +308,48 @@
         "stop": "1981-09-17T19:24Z",
         "parameters": "TimeEnd"
       }
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData3.2/hapi",
+        "interval": 300000,
+        "testName": "landing",
+        "emailThreshold": 2,
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000,
+          "bodyRegExp": [
+            "HAPI 3.2",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "url": "https://hapi-server.org/servers/TestData3.2/hapi/data?dataset=DE1/PWI/B_H&start=1981-09-16T02:19Z&stop=1981-09-17T19:24Z",
+        "interval": 300000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": true,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000,
+          "bodyRegExp": [
+            "1981-09-16T02:19Z,1981-09-16T09:10Z,154,https://cdaweb.gsfc.nasa.gov/pub/pre_generated_plots/de/pwi/1981/de1_pwi_0154_19810916_0219_B-H.png,de1_pwi_0154_19810916_0219_B-H.png",
+            ""
+          ]
+        }
+      }
+    ]
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
@@ -131,6 +370,40 @@
         "stop": "1970-01-01T00:00:20Z",
         "parameters": "vector"
       }
-    }
+    },
+    "x_URLWatcher": [
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "http://hapi-server.org/servers/TestData3.3/hapi",
+        "interval": 600000,
+        "testName": "landing",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "http://hapi-server.org/servers/TestData3.3/hapi/catalog",
+        "interval": 601000,
+        "testName": "catalog",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
+      }
+    ]
   }
 ]

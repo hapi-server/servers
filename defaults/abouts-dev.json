@@ -17,7 +17,41 @@
             "stop": "2018-01-19T00:00Z",
             "parameters": "SML"
             }
-        }
+        },
+        "x_URLWatcher": [
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://supermag.jhuapl.edu/hapi",
+                "interval": 600000,
+                "testName": "landing",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            },
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://supermag.jhuapl.edu/hapi/catalog",
+                "interval": 601000,
+                "testName": "catalog",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            }
+        ]
     },
     {
         "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
@@ -28,7 +62,41 @@
         "x_SPASE": {
             "PersonID": "spase://SMWG/Person/UNKNOWN",
             "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-        }
+        },
+        "x_URLWatcher": [
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "http://rweigel.dynu.net/servers/PSWS/hapi",
+                "interval": 600000,
+                "testName": "landing",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            },
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "http://rweigel.dynu.net/servers/PSWS/hapi/catalog",
+                "interval": 601000,
+                "testName": "catalog",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            }
+        ]
     },
     {
         "x_url": "https://pds-ppi.igpp.ucla.edu/hapi",
@@ -39,7 +107,41 @@
         "x_SPASE": {
             "PersonID": "spase://SMWG/Person/UNKNOWN",
             "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-        }
+        },
+        "x_URLWatcher": [
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://pds-ppi.igpp.ucla.edu/hapi",
+                "interval": 600000,
+                "testName": "landing",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            },
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://pds-ppi.igpp.ucla.edu/hapi/catalog",
+                "interval": 601000,
+                "testName": "catalog",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            }
+        ]
     },
     {
         "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -50,7 +152,41 @@
         "x_SPASE": {
             "PersonID": "spase://SMWG/Person/UNKNOWN",
             "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-        }
+        },
+        "x_URLWatcher": [
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://jfaden.net/HapiServerDemo/hapi",
+                "interval": 600000,
+                "testName": "landing",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            },
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://jfaden.net/HapiServerDemo/hapi/catalog",
+                "interval": 601000,
+                "testName": "catalog",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            }
+        ]
     },
     {
         "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -61,7 +197,41 @@
         "x_SPASE": {
             "PersonID": "spase://SMWG/Person/UNKNOWN",
             "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-        }
+        },
+        "x_URLWatcher": [
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://cottagesystems.com/server/esac/hapi",
+                "interval": 600000,
+                "testName": "landing",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            },
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://cottagesystems.com/server/esac/hapi/catalog",
+                "interval": 601000,
+                "testName": "catalog",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            }
+        ]
     },
     {
         "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -72,6 +242,40 @@
         "x_SPASE": {
             "PersonID": "spase://SMWG/Person/UNKNOWN",
             "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-        }
+        },
+        "x_URLWatcher": [
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://cottagesystems.com/server/cdaweb/hapi",
+                "interval": 600000,
+                "testName": "landing",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            },
+            {
+                "emailAlerts": true,
+                "emailAlertsTo": "rweigel@gmu.edu",
+                "emailThreshold": 2,
+                "url": "https://cottagesystems.com/server/cdaweb/hapi/catalog",
+                "interval": 601000,
+                "testName": "catalog",
+                "tests": {
+                    "lengthChanged": true,
+                    "statusCode": 200,
+                    "md5Changed": false,
+                    "firstByte": 1000,
+                    "total": 2000,
+                    "download": 1000
+                }
+            }
+        ]
     }
 ]

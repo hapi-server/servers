@@ -52,14 +52,8 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:21Z",
-    "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)",
-    "x_LastChange": "2026-12-29T22:46:21Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "x_LastUpdateAttempt": "2026-12-29T22:53:20Z",
+    "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
   },
   {
     "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
@@ -105,14 +99,8 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:24Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))",
-    "x_LastChange": "2026-12-29T22:46:24Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "x_LastUpdateAttempt": "2026-12-29T22:53:23Z",
+    "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))"
   },
   {
     "x_url": "https://pds-ppi.igpp.ucla.edu/hapi",
@@ -123,11 +111,6 @@
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-    },
-    "HAPI": "3.1",
-    "status": {
-      "code": 1200,
-      "message": "OK"
     },
     "x_URLWatcher": [
       {
@@ -163,13 +146,12 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:34Z",
-    "x_LastChange": "2026-12-29T22:46:34Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "HAPI": "3.1",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
   },
   {
     "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -180,12 +162,6 @@
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-    },
-    "HAPI": "3.2",
-    "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
-    "status": {
-      "code": 1200,
-      "message": "OK"
     },
     "x_URLWatcher": [
       {
@@ -221,66 +197,13 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:35Z",
-    "x_LastChange": "2026-12-29T22:46:35Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root": {
-          "new_value": {
-            "x_url": "https://jfaden.net/HapiServerDemo/hapi",
-            "id": "FadenTest",
-            "title": "Demo Server",
-            "contact": "Jeremy Faden <faden@cottagesystems.com>",
-            "contactID": "faden@cottagesystems.com",
-            "x_SPASE": {
-              "PersonID": "spase://SMWG/Person/UNKNOWN",
-              "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-            },
-            "HAPI": "3.2",
-            "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
-            "status": {
-              "code": 1200,
-              "message": "OK"
-            },
-            "x_URLWatcher": [
-              {
-                "emailAlerts": true,
-                "emailAlertsTo": "rweigel@gmu.edu",
-                "emailThreshold": 2,
-                "url": "https://jfaden.net/HapiServerDemo/hapi",
-                "interval": 600000,
-                "testName": "landing",
-                "tests": {
-                  "lengthChanged": true,
-                  "statusCode": 200,
-                  "md5Changed": false,
-                  "firstByte": 1000,
-                  "total": 2000,
-                  "download": 1000
-                }
-              },
-              {
-                "emailAlerts": true,
-                "emailAlertsTo": "rweigel@gmu.edu",
-                "emailThreshold": 2,
-                "url": "https://jfaden.net/HapiServerDemo/hapi/catalog",
-                "interval": 601000,
-                "testName": "catalog",
-                "tests": {
-                  "lengthChanged": true,
-                  "statusCode": 200,
-                  "md5Changed": false,
-                  "firstByte": 1000,
-                  "total": 2000,
-                  "download": 1000
-                }
-              }
-            ]
-          },
-          "old_value": {}
-        }
-      }
-    }
+    "HAPI": "3.2",
+    "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -292,14 +215,6 @@
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
-    "HAPI": "3.2",
-    "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
-    "x_buildTime": "2026-10-14T16:38:25Z",
-    "status": {
-      "code": 1200,
-      "message": "OK request successful"
-    },
-    "x_modificationDate": "2026-03-30T17:08:04.921Z",
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -334,68 +249,15 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:35Z",
-    "x_LastChange": "2026-12-29T22:46:35Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root": {
-          "new_value": {
-            "x_url": "https://cottagesystems.com/server/esac/hapi",
-            "id": "ESAC-Cluster",
-            "title": "Cluster Science Archive - Jeremy",
-            "contact": "https://www.cosmos.esa.int/web/csa/cluster-helpdesk",
-            "contactID": "faden@cottagesystems.org",
-            "x_SPASE": {
-              "PersonID": "spase://SMWG/Person/UNKNOWN",
-              "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-            },
-            "HAPI": "3.2",
-            "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
-            "x_buildTime": "2026-10-14T16:38:25Z",
-            "status": {
-              "code": 1200,
-              "message": "OK request successful"
-            },
-            "x_modificationDate": "2026-03-30T17:08:04.921Z",
-            "x_URLWatcher": [
-              {
-                "emailAlerts": true,
-                "emailAlertsTo": "rweigel@gmu.edu",
-                "emailThreshold": 2,
-                "url": "https://cottagesystems.com/server/esac/hapi",
-                "interval": 600000,
-                "testName": "landing",
-                "tests": {
-                  "lengthChanged": true,
-                  "statusCode": 200,
-                  "md5Changed": false,
-                  "firstByte": 1000,
-                  "total": 2000,
-                  "download": 1000
-                }
-              },
-              {
-                "emailAlerts": true,
-                "emailAlertsTo": "rweigel@gmu.edu",
-                "emailThreshold": 2,
-                "url": "https://cottagesystems.com/server/esac/hapi/catalog",
-                "interval": 601000,
-                "testName": "catalog",
-                "tests": {
-                  "lengthChanged": true,
-                  "statusCode": 200,
-                  "md5Changed": false,
-                  "firstByte": 1000,
-                  "total": 2000,
-                  "download": 1000
-                }
-              }
-            ]
-          },
-          "old_value": {}
-        }
-      }
-    }
+    "HAPI": "3.2",
+    "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
+    "x_buildTime": "2026-10-14T16:38:25Z",
+    "status": {
+      "code": 1200,
+      "message": "OK request successful"
+    },
+    "x_modificationDate": "2026-03-30T17:08:04.921Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -407,15 +269,6 @@
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
-    "HAPI": "3.2",
-    "description": "CDF data sets from CDAWeb.",
-    "x_server_version": "2026-08-13T10:15",
-    "status": {
-      "code": 1200,
-      "message": "OK request successful"
-    },
-    "x_modificationDate": "2026-10-08T11:28:30.461Z",
-    "x_buildTime": "2026-11-10T17:51:08Z",
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -450,68 +303,15 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:35Z",
-    "x_LastChange": "2026-12-29T22:46:35Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root": {
-          "new_value": {
-            "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
-            "id": "CDAWebDev",
-            "title": "CDAWeb HAPI Server",
-            "contact": "Jeremy Faden <faden@cottagesystems.com>",
-            "contactID": "faden@cottagesystems.org",
-            "x_SPASE": {
-              "PersonID": "spase://SMWG/Person/UNKNOWN",
-              "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
-            },
-            "HAPI": "3.2",
-            "description": "CDF data sets from CDAWeb.",
-            "x_server_version": "2026-08-13T10:15",
-            "status": {
-              "code": 1200,
-              "message": "OK request successful"
-            },
-            "x_modificationDate": "2026-10-08T11:28:30.461Z",
-            "x_buildTime": "2026-11-10T17:51:08Z",
-            "x_URLWatcher": [
-              {
-                "emailAlerts": true,
-                "emailAlertsTo": "rweigel@gmu.edu",
-                "emailThreshold": 2,
-                "url": "https://cottagesystems.com/server/cdaweb/hapi",
-                "interval": 600000,
-                "testName": "landing",
-                "tests": {
-                  "lengthChanged": true,
-                  "statusCode": 200,
-                  "md5Changed": false,
-                  "firstByte": 1000,
-                  "total": 2000,
-                  "download": 1000
-                }
-              },
-              {
-                "emailAlerts": true,
-                "emailAlertsTo": "rweigel@gmu.edu",
-                "emailThreshold": 2,
-                "url": "https://cottagesystems.com/server/cdaweb/hapi/catalog",
-                "interval": 601000,
-                "testName": "catalog",
-                "tests": {
-                  "lengthChanged": true,
-                  "statusCode": 200,
-                  "md5Changed": false,
-                  "firstByte": 1000,
-                  "total": 2000,
-                  "download": 1000
-                }
-              }
-            ]
-          },
-          "old_value": {}
-        }
-      }
-    }
+    "HAPI": "3.2",
+    "description": "CDF data sets from CDAWeb.",
+    "x_server_version": "2026-08-13T10:15",
+    "status": {
+      "code": 1200,
+      "message": "OK request successful"
+    },
+    "x_modificationDate": "2026-10-08T11:28:30.461Z",
+    "x_buildTime": "2026-11-10T17:51:08Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
   }
 ]

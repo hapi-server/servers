@@ -22,7 +22,7 @@
       {
         "emailAlerts": true,
         "emailAlertsTo": "rweigel@gmu.edu",
-        "emailThreshold": 2,
+        "emailThreshold": 1,
         "url": "https://cdaweb.gsfc.nasa.gov/hapi",
         "interval": 600000,
         "testName": "landing",
@@ -32,15 +32,19 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "HAPI",
+            ""
+          ]
         }
       },
       {
         "emailAlerts": true,
         "emailAlertsTo": "rweigel@gmu.edu",
-        "emailThreshold": 2,
+        "emailThreshold": 1,
         "url": "https://cdaweb.gsfc.nasa.gov/hapi/catalog",
-        "interval": 601000,
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -48,17 +52,130 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "AC_H0_MFI",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 1,
+        "url": "https://cdaweb.gsfc.nasa.gov/hapi/data?id=DSCOVR_H0_MAG&parameters=B1GSE&time.min=2019-06-08T00:00:00Z&time.max=2019-06-08T00:01:00.000Z",
+        "interval": 7200000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 2000
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:45:54Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443) at 0x10292e350>, 'Connection to cdaweb.gsfc.nasa.gov timed out. (connect timeout=10)'))",
-    "x_LastChange": "2026-12-29T22:45:56Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:11Z",
+    "x_LastUpdateError": "HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443) at 0x102d9a350>, 'Connection to cdaweb.gsfc.nasa.gov timed out. (connect timeout=10)'))",
+    "x_LastChange": "2026-12-29T22:53:12Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 1,
+            "url": "https://cdaweb.gsfc.nasa.gov/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "HAPI",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://cdaweb.gsfc.nasa.gov/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 1,
+            "url": "https://cdaweb.gsfc.nasa.gov/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "AC_H0_MFI",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://cdaweb.gsfc.nasa.gov/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      },
+      "iterable_item_added": {
+        "root['x_URLWatcher'][2]": {
+          "emailAlerts": true,
+          "emailAlertsTo": "rweigel@gmu.edu",
+          "emailThreshold": 1,
+          "url": "https://cdaweb.gsfc.nasa.gov/hapi/data?id=DSCOVR_H0_MAG&parameters=B1GSE&time.min=2019-06-08T00:00:00Z&time.max=2019-06-08T00:01:00.000Z",
+          "interval": 7200000,
+          "testName": "data",
+          "tests": {
+            "lengthChanged": true,
+            "statusCode": 200,
+            "md5Changed": false,
+            "firstByte": 2000,
+            "total": 4000,
+            "download": 2000
+          }
+        }
+      }
     }
   },
   {
@@ -94,7 +211,11 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "SSCWeb",
+            ""
+          ]
         }
       },
       {
@@ -110,17 +231,168 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
+          "download": 1000,
+          "bodyRegExp": [
+            "akebono",
+            ""
+          ]
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://hapi-server.org/servers/SSCWeb/hapi/data?id=active&time.min=1990-01-01T00:00:00.000Z&time.max=1990-01-01T00:00:02.000Z",
+        "interval": 601000,
+        "testName": "data",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 2000,
+          "total": 2000,
           "download": 1000
+        }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://sscweb.gsfc.nasa.gov/cgi-bin/Locator.cgi?&SPCR=active&active_res=&START_TIME=1990+001+00:00:00&STOP_TIME=1990+001+00:01:00&RESOLUTION=1&TOD=7&TOD=8&J2000=7&J2000=8&GEO=7&GEO=8&GEO=6&GM=7&GM=8&GM=6&GSE=7&GSE=8&GSE=6&GSM=7&GSM=8&SM=7&SM=8&SM=6&REG_OPT=7&REG_OPT=8&REG_OPT=9&REG_OPT=10&OPT=1&OPT=2&OPT=6&OPT=7&OPT=3&OPT=4&OPT=5&OPT=12&TRC_GEON=3&TRC_GEON=4&TRC_GEON=5&TRC_GEOS=3&TRC_GEOS=4&TRC_GEOS=5&TRC_GMN=3&TRC_GMN=4&TRC_GMN=5&TRC_GMS=3&TRC_GMS=4&TRC_GMS=5&FILTER_DIST_UNITS=1&TOD_APPLY_FILTER=&TODX_MNMX=&TOD_XGT=&TOD_XLT=&TODY_MNMX=&TOD_YGT=&TOD_YLT=&TODZ_MNMX=&TOD_ZGT=&TOD_ZLT=&TODLAT_MNMX=&TOD_LATGT=&TOD_LATLT=&TODLON_MNMX=&TOD_LONGT=&TOD_LONLT=&TODLT_MNMX=&TOD_LTGT=&TOD_LTLT=&J2000_APPLY_FILTER=&J2000X_MNMX=&J2000_XGT=&J2000_XLT=&J2000Y_MNMX=&J2000_YGT=&J2000_YLT=&J2000Z_MNMX=&J2000_ZGT=&J2000_ZLT=&J2000LAT_MNMX=&J2000_LATGT=&J2000_LATLT=&J2000LON_MNMX=&J2000_LONGT=&J2000_LONLT=&J2000LT_MNMX=&J2000_LTGT=&J2000_LTLT=&GEO_APPLY_FILTER=&GEOX_MNMX=&GEO_XGT=&GEO_XLT=&GEOY_MNMX=&GEO_YGT=&GEO_YLT=&GEOZ_MNMX=&GEO_ZGT=&GEO_ZLT=&GEOLAT_MNMX=&GEO_LATGT=&GEO_LATLT=&GEOLON_MNMX=&GEO_LONGT=&GEO_LONLT=&GEOLT_MNMX=&GEO_LTGT=&GEO_LTLT=&GM_APPLY_FILTER=&GMX_MNMX=&GM_XGT=&GM_XLT=&GMY_MNMX=&GM_YGT=&GM_YLT=&GMZ_MNMX=&GM_ZGT=&GM_ZLT=&GMLAT_MNMX=&GM_LATGT=&GM_LATLT=&GMLON_MNMX=&GM_LONGT=&GM_LONLT=&GMLT_MNMX=&GM_LTGT=&GM_LTLT=&GSE_APPLY_FILTER=&GSEX_MNMX=&GSE_XGT=&GSE_XLT=&GSEY_MNMX=&GSE_YGT=&GSE_YLT=&GSEZ_MNMX=&GSE_ZGT=&GSE_ZLT=&GSELAT_MNMX=&GSE_LATGT=&GSE_LATLT=&GSELON_MNMX=&GSE_LONGT=&GSE_LONLT=&GSELT_MNMX=&GSE_LTGT=&GSE_LTLT=&GSM_APPLY_FILTER=&GSMX_MNMX=&GSM_XGT=&GSM_XLT=&GSMY_MNMX=&GSM_YGT=&GSM_YLT=&GSMZ_MNMX=&GSM_ZGT=&GSM_ZLT=&GSMLAT_MNMX=&GSM_LATGT=&GSM_LATLT=&GSMLON_MNMX=&GSM_LONGT=&GSM_LONLT=&GSMLT_MNMX=&GSM_LTGT=&GSM_LTLT=&SM_APPLY_FILTER=&SMX_MNMX=&SM_XGT=&SM_XLT=&SMY_MNMX=&SM_YGT=&SM_YLT=&SMZ_MNMX=&SM_ZGT=&SM_ZLT=&SMLAT_MNMX=&SM_LATGT=&SM_LATLT=&SMLON_MNMX=&SM_LONGT=&SM_LONLT=&SMLT_MNMX=&SM_LTGT=&SM_LTLT=&OTHER_FILTER_DIST_UNITS=1&RD_APPLY=&FS_APPLY=&NS_APPLY=&BS_APPLY=&MG_APPLY=&LV_APPLY=&IL_APPLY=&REG_FLTR_SWITCH=&SCR_APPLY=&SCR=&RTR_APPLY=&RTR=&BTR_APPLY=&NBTR=&SBTR=&EXTERNAL=3&EXT_T1989c=1&KP_LONG_89=4&INTERNAL=1&ALTITUDE=100&DAY=1&TIME=2&DISTANCE=1&DIST_DEC=10&DEG=1&DEG_DEC=4&DEG_DIR=1&OUTPUT_CDF=1&LINES_PAGE=1&RNG_FLTR_METHOD=&PREV_SECTION=TOS&SSC=LOCATOR_GENERAL&SUBMIT=Submit+query+and+wait+for+output&.cgifields=TRC_GEON&.cgifields=REG_OPT&.cgifields=TOD&.cgifields=GEO&.cgifields=TRC_GMS&.cgifields=OPT&.cgifields=GM&.cgifields=J2000&.cgifields=GSE&.cgifields=TRC_GMN&.cgifields=GSM&.cgifields=SM&.cgifields=TRC_GEOS",
+        "interval": 602000,
+        "testName": "data-direct",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 2000,
+          "total": 2000,
+          "download": 1000,
+          "bodyRegExp": [
+            "0.5731567544"
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:45:56Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:12Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/SSCWeb/hapi/about",
-    "x_LastChange": "2026-12-29T22:45:56Z",
+    "x_LastChange": "2026-12-29T22:53:12Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "http://hapi-server.org/servers/SSCWeb/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "SSCWeb",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "http://hapi-server.org/servers/SSCWeb/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "http://hapi-server.org/servers/SSCWeb/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "akebono",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "http://hapi-server.org/servers/SSCWeb/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      },
+      "iterable_item_added": {
+        "root['x_URLWatcher'][2]": {
+          "emailAlerts": true,
+          "emailAlertsTo": "rweigel@gmu.edu",
+          "emailThreshold": 2,
+          "url": "https://hapi-server.org/servers/SSCWeb/hapi/data?id=active&time.min=1990-01-01T00:00:00.000Z&time.max=1990-01-01T00:00:02.000Z",
+          "interval": 601000,
+          "testName": "data",
+          "tests": {
+            "lengthChanged": true,
+            "statusCode": 200,
+            "md5Changed": false,
+            "firstByte": 2000,
+            "total": 2000,
+            "download": 1000
+          }
+        },
+        "root['x_URLWatcher'][3]": {
+          "emailAlerts": true,
+          "emailAlertsTo": "rweigel@gmu.edu",
+          "emailThreshold": 2,
+          "url": "https://sscweb.gsfc.nasa.gov/cgi-bin/Locator.cgi?&SPCR=active&active_res=&START_TIME=1990+001+00:00:00&STOP_TIME=1990+001+00:01:00&RESOLUTION=1&TOD=7&TOD=8&J2000=7&J2000=8&GEO=7&GEO=8&GEO=6&GM=7&GM=8&GM=6&GSE=7&GSE=8&GSE=6&GSM=7&GSM=8&SM=7&SM=8&SM=6&REG_OPT=7&REG_OPT=8&REG_OPT=9&REG_OPT=10&OPT=1&OPT=2&OPT=6&OPT=7&OPT=3&OPT=4&OPT=5&OPT=12&TRC_GEON=3&TRC_GEON=4&TRC_GEON=5&TRC_GEOS=3&TRC_GEOS=4&TRC_GEOS=5&TRC_GMN=3&TRC_GMN=4&TRC_GMN=5&TRC_GMS=3&TRC_GMS=4&TRC_GMS=5&FILTER_DIST_UNITS=1&TOD_APPLY_FILTER=&TODX_MNMX=&TOD_XGT=&TOD_XLT=&TODY_MNMX=&TOD_YGT=&TOD_YLT=&TODZ_MNMX=&TOD_ZGT=&TOD_ZLT=&TODLAT_MNMX=&TOD_LATGT=&TOD_LATLT=&TODLON_MNMX=&TOD_LONGT=&TOD_LONLT=&TODLT_MNMX=&TOD_LTGT=&TOD_LTLT=&J2000_APPLY_FILTER=&J2000X_MNMX=&J2000_XGT=&J2000_XLT=&J2000Y_MNMX=&J2000_YGT=&J2000_YLT=&J2000Z_MNMX=&J2000_ZGT=&J2000_ZLT=&J2000LAT_MNMX=&J2000_LATGT=&J2000_LATLT=&J2000LON_MNMX=&J2000_LONGT=&J2000_LONLT=&J2000LT_MNMX=&J2000_LTGT=&J2000_LTLT=&GEO_APPLY_FILTER=&GEOX_MNMX=&GEO_XGT=&GEO_XLT=&GEOY_MNMX=&GEO_YGT=&GEO_YLT=&GEOZ_MNMX=&GEO_ZGT=&GEO_ZLT=&GEOLAT_MNMX=&GEO_LATGT=&GEO_LATLT=&GEOLON_MNMX=&GEO_LONGT=&GEO_LONLT=&GEOLT_MNMX=&GEO_LTGT=&GEO_LTLT=&GM_APPLY_FILTER=&GMX_MNMX=&GM_XGT=&GM_XLT=&GMY_MNMX=&GM_YGT=&GM_YLT=&GMZ_MNMX=&GM_ZGT=&GM_ZLT=&GMLAT_MNMX=&GM_LATGT=&GM_LATLT=&GMLON_MNMX=&GM_LONGT=&GM_LONLT=&GMLT_MNMX=&GM_LTGT=&GM_LTLT=&GSE_APPLY_FILTER=&GSEX_MNMX=&GSE_XGT=&GSE_XLT=&GSEY_MNMX=&GSE_YGT=&GSE_YLT=&GSEZ_MNMX=&GSE_ZGT=&GSE_ZLT=&GSELAT_MNMX=&GSE_LATGT=&GSE_LATLT=&GSELON_MNMX=&GSE_LONGT=&GSE_LONLT=&GSELT_MNMX=&GSE_LTGT=&GSE_LTLT=&GSM_APPLY_FILTER=&GSMX_MNMX=&GSM_XGT=&GSM_XLT=&GSMY_MNMX=&GSM_YGT=&GSM_YLT=&GSMZ_MNMX=&GSM_ZGT=&GSM_ZLT=&GSMLAT_MNMX=&GSM_LATGT=&GSM_LATLT=&GSMLON_MNMX=&GSM_LONGT=&GSM_LONLT=&GSMLT_MNMX=&GSM_LTGT=&GSM_LTLT=&SM_APPLY_FILTER=&SMX_MNMX=&SM_XGT=&SM_XLT=&SMY_MNMX=&SM_YGT=&SM_YLT=&SMZ_MNMX=&SM_ZGT=&SM_ZLT=&SMLAT_MNMX=&SM_LATGT=&SM_LATLT=&SMLON_MNMX=&SM_LONGT=&SM_LONLT=&SMLT_MNMX=&SM_LTGT=&SM_LTLT=&OTHER_FILTER_DIST_UNITS=1&RD_APPLY=&FS_APPLY=&NS_APPLY=&BS_APPLY=&MG_APPLY=&LV_APPLY=&IL_APPLY=&REG_FLTR_SWITCH=&SCR_APPLY=&SCR=&RTR_APPLY=&RTR=&BTR_APPLY=&NBTR=&SBTR=&EXTERNAL=3&EXT_T1989c=1&KP_LONG_89=4&INTERNAL=1&ALTITUDE=100&DAY=1&TIME=2&DISTANCE=1&DIST_DEC=10&DEG=1&DEG_DEC=4&DEG_DIR=1&OUTPUT_CDF=1&LINES_PAGE=1&RNG_FLTR_METHOD=&PREV_SECTION=TOS&SSC=LOCATOR_GENERAL&SUBMIT=Submit+query+and+wait+for+output&.cgifields=TRC_GEON&.cgifields=REG_OPT&.cgifields=TOD&.cgifields=GEO&.cgifields=TRC_GMS&.cgifields=OPT&.cgifields=GM&.cgifields=J2000&.cgifields=GSE&.cgifields=TRC_GMN&.cgifields=GSM&.cgifields=SM&.cgifields=TRC_GEOS",
+          "interval": 602000,
+          "testName": "data-direct",
+          "tests": {
+            "lengthChanged": true,
+            "statusCode": 200,
+            "md5Changed": false,
+            "firstByte": 2000,
+            "total": 2000,
+            "download": 1000,
+            "bodyRegExp": [
+              "0.5731567544"
+            ]
+          }
+        }
+      }
     }
   },
   {
@@ -132,12 +404,6 @@
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/Katherine.Cariglia"
     },
-    "HAPI": "3.3",
-    "status": {
-      "code": 1200,
-      "message": "OK"
-    },
-    "citation": "https://cedar.openmadrigal.org",
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -172,25 +438,13 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:13Z",
-    "x_LastChange": "2026-12-29T22:46:13Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['HAPI']",
-        "root['status']",
-        "root['citation']",
-        "root['x_URLWatcher']"
-      ],
-      "dictionary_item_removed": [
-        "root['x_SPASE']['RepositoryID']"
-      ],
-      "values_changed": {
-        "root['contact']": {
-          "new_value": "K Cariglia",
-          "old_value": "Katherine Cariglia"
-        }
-      }
-    }
+    "HAPI": "3.3",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "citation": "https://cedar.openmadrigal.org",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:13Z"
   },
   {
     "x_url": "https://amda.irap.omp.eu/service/hapi",
@@ -225,7 +479,11 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "amda",
+            ""
+          ]
         }
       },
       {
@@ -233,7 +491,7 @@
         "emailAlertsTo": "rweigel@gmu.edu",
         "emailThreshold": 2,
         "url": "https://amda.irap.omp.eu/service/hapi/catalog",
-        "interval": 601000,
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -241,17 +499,96 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "ace-imf-all",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:13Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:13Z",
     "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)",
-    "x_LastChange": "2026-12-29T22:46:13Z",
+    "x_LastChange": "2026-12-29T22:53:13Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://amda.irap.omp.eu/service/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "amda",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://amda.irap.omp.eu/service/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://amda.irap.omp.eu/service/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "ace-imf-all",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://amda.irap.omp.eu/service/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   },
   {
@@ -273,14 +610,6 @@
         "parameters": "B_xyz_gse"
       }
     },
-    "HAPI": "3.2",
-    "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
-    "x_hapi_home": "/tmp/hapi-server/",
-    "status": {
-      "code": 1200,
-      "message": "OK request successful"
-    },
-    "x_buildTime": "2024-03-12T07:42:00",
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -295,7 +624,11 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "Cluster",
+            ""
+          ]
         }
       },
       {
@@ -303,7 +636,7 @@
         "emailAlertsTo": "rweigel@gmu.edu",
         "emailThreshold": 2,
         "url": "https://csatools.esac.esa.int/HapiServer/hapi/catalog",
-        "interval": 601000,
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -311,16 +644,103 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "C4_CP",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:14Z",
-    "x_LastChange": "2026-12-29T22:46:14Z",
+    "HAPI": "3.2",
+    "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
+    "x_hapi_home": "/tmp/hapi-server/",
+    "status": {
+      "code": 1200,
+      "message": "OK request successful"
+    },
+    "x_buildTime": "2024-03-12T07:42:00",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:13Z",
+    "x_LastChange": "2026-12-29T22:53:13Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://csatools.esac.esa.int/HapiServer/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "Cluster",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://csatools.esac.esa.int/HapiServer/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://csatools.esac.esa.int/HapiServer/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "C4_CP",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://csatools.esac.esa.int/HapiServer/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   },
   {
@@ -335,8 +755,8 @@
     },
     "x_URLWatcher": [
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
         "url": "https://iswa.gsfc.nasa.gov/hapi",
         "interval": 600000,
@@ -347,15 +767,19 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "ISWA",
+            ""
+          ]
         }
       },
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
         "url": "https://iswa.gsfc.nasa.gov/hapi/catalog",
-        "interval": 601000,
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -363,17 +787,96 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "dst_final",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:14Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:14Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: https://iswa.gsfc.nasa.gov/hapi/about",
-    "x_LastChange": "2026-12-29T22:46:14Z",
+    "x_LastChange": "2026-12-29T22:53:14Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "https://iswa.gsfc.nasa.gov/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "ISWA",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://iswa.gsfc.nasa.gov/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "https://iswa.gsfc.nasa.gov/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "dst_final",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://iswa.gsfc.nasa.gov/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   },
   {
@@ -396,34 +899,33 @@
         "parameters": "F"
       }
     },
-    "HAPI": "3.0",
-    "status": {
-      "code": 1200,
-      "message": "OK"
-    },
     "x_URLWatcher": [
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
-        "url": "https://vires.services/hapi",
+        "url": "https://vires.services/hapi/",
         "interval": 600000,
         "testName": "landing",
         "tests": {
           "lengthChanged": true,
           "statusCode": 200,
           "md5Changed": false,
-          "firstByte": 1000,
-          "total": 2000,
-          "download": 1000
+          "firstByte": 2000,
+          "total": 4000,
+          "download": 3000,
+          "bodyRegExp": [
+            "VirES",
+            ""
+          ]
         }
       },
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
         "url": "https://vires.services/hapi/catalog",
-        "interval": 601000,
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -431,16 +933,100 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "SW_OPER_MAGA_LR_1B",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:15Z",
-    "x_LastChange": "2026-12-29T22:46:15Z",
+    "HAPI": "3.0",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:15Z",
+    "x_LastChange": "2026-12-29T22:53:15Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "https://vires.services/hapi/",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 2000,
+              "total": 4000,
+              "download": 3000,
+              "bodyRegExp": [
+                "VirES",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://vires.services/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "https://vires.services/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "SW_OPER_MAGA_LR_1B",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://vires.services/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   },
   {
@@ -467,11 +1053,6 @@
     "x_warnings": [
       "Some institutes choose to embargo their data for a short time. For more information see https://imag-data.bgs.ac.uk/GIN_V1/index.jsp#embargo_data_plots"
     ],
-    "HAPI": "3.1",
-    "status": {
-      "code": 1200,
-      "message": "ok"
-    },
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -506,13 +1087,12 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:16Z",
-    "x_LastChange": "2026-12-29T22:46:16Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "HAPI": "3.1",
+    "status": {
+      "code": 1200,
+      "message": "ok"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:15Z"
   },
   {
     "x_url": "https://api.phys.ucalgary.ca/hapi",
@@ -523,11 +1103,6 @@
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/HAPI/UCalgary/SRS"
-    },
-    "HAPI": "3.3",
-    "status": {
-      "code": 1200,
-      "message": "OK"
     },
     "x_URLWatcher": [
       {
@@ -563,13 +1138,12 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:16Z",
-    "x_LastChange": "2026-12-29T22:46:16Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "HAPI": "3.3",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:15Z"
   },
   {
     "x_url": "https://www.ncei.noaa.gov/cloud-access/space-weather-portal/api/v1/hapi",
@@ -580,12 +1154,6 @@
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/HAPI/NESDIS_SPACE_WEATHER_PORTAL"
     },
-    "HAPI": "3.2.0",
-    "status": {
-      "code": 1200,
-      "message": "OK"
-    },
-    "description": "Space weather data from NOAA platforms.",
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -620,13 +1188,13 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:16Z",
-    "x_LastChange": "2026-12-29T22:46:16Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "HAPI": "3.2.0",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "description": "Space weather data from NOAA platforms.",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:16Z"
   },
   {
     "x_url": "https://wdcapi.bgs.ac.uk/hapi",
@@ -646,12 +1214,6 @@
         "parameters": "Field_Vector"
       }
     },
-    "HAPI": "3.2",
-    "status": {
-      "code": 1200,
-      "message": "OK"
-    },
-    "description": "Web API for the WDC at Edinburgh datasets. Data is offered at cadences of: minute, hour, day, month and year. K-index data is also available. Data are delivered on a best-quality basis, and converted on-the-fly to the requested orientation and file format. All data are definitive.",
     "x_URLWatcher": [
       {
         "emailAlerts": true,
@@ -686,13 +1248,13 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:17Z",
-    "x_LastChange": "2026-12-29T22:46:17Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "HAPI": "3.2",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "description": "Web API for the WDC at Edinburgh datasets. Data is offered at cadences of: minute, hour, day, month and year. K-index data is also available. Data are delivered on a best-quality basis, and converted on-the-fly to the requested orientation and file format. All data are definitive.",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:16Z"
   },
   {
     "x_url": "https://lasp.colorado.edu/lisird/hapi",
@@ -715,10 +1277,10 @@
     },
     "x_URLWatcher": [
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
-        "url": "https://lasp.colorado.edu/lisird/hapi",
+        "url": "http://lasp.colorado.edu/lisird/hapi",
         "interval": 600000,
         "testName": "landing",
         "tests": {
@@ -727,15 +1289,19 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "LASP",
+            ""
+          ]
         }
       },
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
-        "url": "https://lasp.colorado.edu/lisird/hapi/catalog",
-        "interval": 601000,
+        "url": "http://lasp.colorado.edu/lisird/hapi/catalog",
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -743,17 +1309,96 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "empire_tsi",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:17Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:16Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: https://lasp.colorado.edu/lisird/hapi/about",
-    "x_LastChange": "2026-12-29T22:46:17Z",
+    "x_LastChange": "2026-12-29T22:53:16Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "http://lasp.colorado.edu/lisird/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "LASP",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://lasp.colorado.edu/lisird/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "http://lasp.colorado.edu/lisird/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "empire_tsi",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://lasp.colorado.edu/lisird/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   },
   {
@@ -765,11 +1410,6 @@
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/HAPI/WDC-Kyoto-HAPI"
-    },
-    "HAPI": "3.3.1",
-    "status": {
-      "code": 1200,
-      "message": "OK"
     },
     "x_URLWatcher": [
       {
@@ -805,15 +1445,12 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:19Z",
-    "x_LastChange": "2026-12-29T22:46:19Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['HAPI']",
-        "root['status']",
-        "root['x_URLWatcher']"
-      ]
-    }
+    "HAPI": "3.3.1",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:18Z"
   },
   {
     "x_url": "https://hapi.spaceweather.knmi.nl/hapi",
@@ -834,12 +1471,6 @@
         "stop": "2000-08-02T00:00:00.000Z",
         "parameters": "density"
       }
-    },
-    "citation": "",
-    "HAPI": "3.1",
-    "status": {
-      "code": 1200,
-      "message": "HAPI 1200: OK"
     },
     "x_URLWatcher": [
       {
@@ -875,13 +1506,13 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:20Z",
-    "x_LastChange": "2026-12-29T22:46:20Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
-    }
+    "citation": "",
+    "HAPI": "3.1",
+    "status": {
+      "code": 1200,
+      "message": "HAPI 1200: OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-29T22:53:19Z"
   },
   {
     "x_url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
@@ -895,8 +1526,8 @@
     },
     "x_URLWatcher": [
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
         "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
         "interval": 600000,
@@ -907,15 +1538,19 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "Helioviewer",
+            ""
+          ]
         }
       },
       {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlerts": false,
+        "emailAlertsTo": "",
         "emailThreshold": 2,
         "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi/catalog",
-        "interval": 601000,
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -923,17 +1558,96 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "EIT",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:20Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:19Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: https://api.helioviewer.org/hapi/Helioviewer/hapi/about",
-    "x_LastChange": "2026-12-29T22:46:20Z",
+    "x_LastChange": "2026-12-29T22:53:19Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "Helioviewer",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": false,
+            "emailAlertsTo": "",
+            "emailThreshold": 2,
+            "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "EIT",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://api.helioviewer.org/hapi/Helioviewer/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   },
   {
@@ -958,9 +1672,9 @@
     "x_URLWatcher": [
       {
         "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlertsTo": "faden@cottagesystems.com",
         "emailThreshold": 2,
-        "url": "https://planet.physics.uiowa.edu/das/das2Server/hapi",
+        "url": "http://planet.physics.uiowa.edu/das/das2Server/hapi",
         "interval": 600000,
         "testName": "landing",
         "tests": {
@@ -969,15 +1683,19 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "Das2",
+            ""
+          ]
         }
       },
       {
         "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailAlertsTo": "faden@cottagesystems.com",
         "emailThreshold": 2,
-        "url": "https://planet.physics.uiowa.edu/das/das2Server/hapi/catalog",
-        "interval": 601000,
+        "url": "http://planet.physics.uiowa.edu/das/das2Server/hapi/catalog",
+        "interval": 600000,
         "testName": "catalog",
         "tests": {
           "lengthChanged": true,
@@ -985,17 +1703,96 @@
           "md5Changed": false,
           "firstByte": 1000,
           "total": 2000,
-          "download": 1000
+          "download": 1000,
+          "bodyRegExp": [
+            "Cassini",
+            ""
+          ]
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:46:20Z",
+    "x_LastUpdateAttempt": "2026-12-29T22:53:20Z",
     "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)",
-    "x_LastChange": "2026-12-29T22:46:20Z",
+    "x_LastChange": "2026-12-29T22:53:20Z",
     "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['x_URLWatcher']"
-      ]
+      "values_changed": {
+        "root['x_URLWatcher'][0]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "faden@cottagesystems.com",
+            "emailThreshold": 2,
+            "url": "http://planet.physics.uiowa.edu/das/das2Server/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "Das2",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://planet.physics.uiowa.edu/das/das2Server/hapi",
+            "interval": 600000,
+            "testName": "landing",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        },
+        "root['x_URLWatcher'][1]": {
+          "new_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "faden@cottagesystems.com",
+            "emailThreshold": 2,
+            "url": "http://planet.physics.uiowa.edu/das/das2Server/hapi/catalog",
+            "interval": 600000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000,
+              "bodyRegExp": [
+                "Cassini",
+                ""
+              ]
+            }
+          },
+          "old_value": {
+            "emailAlerts": true,
+            "emailAlertsTo": "rweigel@gmu.edu",
+            "emailThreshold": 2,
+            "url": "https://planet.physics.uiowa.edu/das/das2Server/hapi/catalog",
+            "interval": 601000,
+            "testName": "catalog",
+            "tests": {
+              "lengthChanged": true,
+              "statusCode": 200,
+              "md5Changed": false,
+              "firstByte": 1000,
+              "total": 2000,
+              "download": 1000
+            }
+          }
+        }
+      }
     }
   }
 ]

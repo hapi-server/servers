@@ -18,26 +18,38 @@
         "parameters": "SML"
       }
     },
-    "x_LastUpdateAttempt": "2026-12-29T16:05:49Z",
+    "x_LastUpdateAttempt": "2026-12-29T19:28:54Z",
     "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
   },
   {
     "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
     "id": "PSWS",
-    "title": "PSWS HAPI Server",
-    "contact": "wdengelke@retiree.ua.edu",
+    "title": "PSWS (dev)",
+    "contact": "Bob Weigel",
     "contactID": "rweigel@gmu.edu",
     "x_SPASE": {
       "PersonID": "spase://SMWG/Person/UNKNOWN",
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
-    "HAPI": "3.3",
-    "status": {
-      "code": 1200,
-      "message": "OK"
-    },
-    "x_LastUpdateAttempt": "2026-12-29T16:05:53Z",
-    "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))"
+    "x_LastUpdateAttempt": "2026-12-29T19:28:57Z",
+    "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))",
+    "x_LastChange": "2026-12-29T19:28:57Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_removed": [
+        "root['HAPI']",
+        "root['status']"
+      ],
+      "values_changed": {
+        "root['title']": {
+          "new_value": "PSWS (dev)",
+          "old_value": "PSWS HAPI Server"
+        },
+        "root['contact']": {
+          "new_value": "Bob Weigel",
+          "old_value": "wdengelke@retiree.ua.edu"
+        }
+      }
+    }
   },
   {
     "x_url": "https://pds-ppi.igpp.ucla.edu/hapi",
@@ -54,7 +66,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T16:05:53Z"
+    "x_LastUpdateAttempt": "2026-12-29T19:28:57Z"
   },
   {
     "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -67,12 +79,12 @@
       "RepositoryID": "spase://SMWG/Repository/UNKNOWN"
     },
     "HAPI": "3.2",
+    "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
     "status": {
       "code": 1200,
       "message": "OK"
     },
-    "description": "This server is used to quickly demonstrate new parts of the API so that clients can be coded and tested.  This contains no data of value.",
-    "x_LastUpdateAttempt": "2026-12-29T16:05:53Z"
+    "x_LastUpdateAttempt": "2026-12-29T19:28:58Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -86,14 +98,19 @@
     },
     "HAPI": "3.2",
     "description": "This HAPI server is based on responses provided by the TAP server at https://csa.esac.esa.int/csa-sl-tap/",
+    "x_buildTime": "2026-10-14T16:38:25Z",
     "status": {
       "code": 1200,
       "message": "OK request successful"
     },
-    "x_hapi_home": "/tmp/hapi-server/",
     "x_modificationDate": "2026-03-30T17:08:04.921Z",
-    "x_buildTime": "2026-10-14T16:38:25Z",
-    "x_LastUpdateAttempt": "2026-12-29T16:05:53Z"
+    "x_LastUpdateAttempt": "2026-12-29T19:28:58Z",
+    "x_LastChange": "2026-12-29T19:28:58Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_removed": [
+        "root['x_hapi_home']"
+      ]
+    }
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -114,6 +131,6 @@
     },
     "x_modificationDate": "2026-10-08T11:28:30.461Z",
     "x_buildTime": "2026-11-10T17:51:08Z",
-    "x_LastUpdateAttempt": "2026-12-29T16:05:53Z"
+    "x_LastUpdateAttempt": "2026-12-29T19:28:58Z"
   }
 ]

@@ -74,6 +74,22 @@
           "total": 4000,
           "download": 2000
         }
+      },
+      {
+        "emailAlerts": true,
+        "emailAlertsTo": "rweigel@gmu.edu",
+        "emailThreshold": 2,
+        "url": "https://cdaweb.gsfc.nasa.gov/WS/cdasr/1/dataviews/sp_phys/datasets/AC_H0_MFI/data/20140101T000000Z,20140101T001000Z/Magnitude,BGSEc?format=text",
+        "interval": 600000,
+        "testName": "data-direct",
+        "tests": {
+          "lengthChanged": true,
+          "statusCode": 200,
+          "md5Changed": false,
+          "firstByte": 1000,
+          "total": 2000,
+          "download": 1000
+        }
       }
     ]
   },

@@ -52,7 +52,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:53:20Z",
+    "x_LastUpdateAttempt": "2026-12-30T16:05:51Z",
     "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
   },
   {
@@ -99,7 +99,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:53:23Z",
+    "x_LastUpdateAttempt": "2026-12-30T16:05:54Z",
     "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))"
   },
   {
@@ -151,7 +151,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
+    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
   },
   {
     "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -203,7 +203,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
+    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -257,7 +257,7 @@
       "message": "OK request successful"
     },
     "x_modificationDate": "2026-03-30T17:08:04.921Z",
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
+    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -312,6 +312,6 @@
     },
     "x_modificationDate": "2026-10-08T11:28:30.461Z",
     "x_buildTime": "2026-11-10T17:51:08Z",
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
+    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
   }
 ]

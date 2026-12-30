@@ -40,14 +40,17 @@
         }
       }
     ],
-    "title": "Serve URLWatcher data from https://hapi-server.org/urlwatcher",
-    "HAPI": "3.1",
-    "contact": "rweigel@gmu.edu",
-    "status": {
-      "code": 1200,
-      "message": "OK"
-    },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
+    "x_LastUpdateAttempt": "2026-12-30T16:05:58Z",
+    "x_LastUpdateError": "HTTPSConnectionPool(host='hapi-server.org', port=443): Max retries exceeded with url: /servers-dev/URLWatcher/hapi/about (Caused by ResponseError('too many 503 error responses'))",
+    "x_LastChange": "2026-12-30T16:05:58Z",
+    "x_LastChangeDiff": {
+      "dictionary_item_removed": [
+        "root['title']",
+        "root['HAPI']",
+        "root['contact']",
+        "root['status']"
+      ]
+    }
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.0/hapi",
@@ -110,88 +113,8 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z",
-    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about",
-    "x_LastChange": "2026-12-29T22:53:24Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root['x_URLWatcher'][0]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData2.0/hapi",
-            "interval": 300000,
-            "emailThreshold": 2,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 2000,
-              "bodyRegExp": [
-                "HAPI 2.0",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData2.0/hapi",
-            "interval": 600000,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        },
-        "root['x_URLWatcher'][1]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData2.0/hapi/data?id=dataset1&parameters=scalar&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
-            "interval": 300000,
-            "testName": "data",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 4000,
-              "bodyRegExp": [
-                "1970-01-01T00:00:29.000Z",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData2.0/hapi/catalog",
-            "interval": 601000,
-            "testName": "catalog",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        }
-      }
-    }
+    "x_LastUpdateAttempt": "2026-12-30T16:05:58Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.1/hapi",
@@ -254,88 +177,8 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z",
-    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about",
-    "x_LastChange": "2026-12-29T22:53:24Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root['x_URLWatcher'][0]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData2.1/hapi",
-            "interval": 300000,
-            "emailThreshold": 2,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 4000,
-              "bodyRegExp": [
-                "HAPI 2.1",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData2.1/hapi",
-            "interval": 600000,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        },
-        "root['x_URLWatcher'][1]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData2.1/hapi/data?id=dataset1&parameters=vectorstring&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
-            "interval": 300000,
-            "testName": "data",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 4000,
-              "bodyRegExp": [
-                "a,b,c",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData2.1/hapi/catalog",
-            "interval": 601000,
-            "testName": "catalog",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        }
-      }
-    }
+    "x_LastUpdateAttempt": "2026-12-30T16:05:58Z",
+    "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.0/hapi",
@@ -403,87 +246,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z",
-    "x_LastChange": "2026-12-29T22:53:24Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root['x_URLWatcher'][0]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData3.0/hapi",
-            "interval": 300000,
-            "testName": "landing",
-            "emailThreshold": 2,
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 2000,
-              "bodyRegExp": [
-                "HAPI 3.0",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData3.0/hapi",
-            "interval": 600000,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        },
-        "root['x_URLWatcher'][1]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData3.0/hapi/data?id=dataset1&parameters=spectra_time_dependent_bins&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
-            "interval": 300000,
-            "testName": "data",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 2000,
-              "bodyRegExp": [
-                "1970-01-01T00:00:10.000Z,0,",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData3.0/hapi/catalog",
-            "interval": 601000,
-            "testName": "catalog",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        }
-      }
-    }
+    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -551,87 +314,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z",
-    "x_LastChange": "2026-12-29T22:53:24Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root['x_URLWatcher'][0]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData3.1/hapi",
-            "interval": 300000,
-            "testName": "landing",
-            "emailThreshold": 2,
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 4000,
-              "bodyRegExp": [
-                "HAPI 3.1",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData3.1/hapi",
-            "interval": 600000,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        },
-        "root['x_URLWatcher'][1]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData3.1/hapi/data?id=dataset1&parameters=unicodescalar-1-byte&time.min=1970-01-01T00:00:00Z&time.max=1970-01-01T00:00:30Z",
-            "interval": 300000,
-            "testName": "data",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 2000,
-              "bodyRegExp": [
-                "1970-01-01T00:00:10.000Z,A",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData3.1/hapi/catalog",
-            "interval": 601000,
-            "testName": "catalog",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        }
-      }
-    }
+    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -699,87 +382,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z",
-    "x_LastChange": "2026-12-29T22:53:24Z",
-    "x_LastChangeDiff": {
-      "values_changed": {
-        "root['x_URLWatcher'][0]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData3.2/hapi",
-            "interval": 300000,
-            "testName": "landing",
-            "emailThreshold": 2,
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 2000,
-              "bodyRegExp": [
-                "HAPI 3.2",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData3.2/hapi",
-            "interval": 600000,
-            "testName": "landing",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        },
-        "root['x_URLWatcher'][1]": {
-          "new_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "url": "https://hapi-server.org/servers/TestData3.2/hapi/data?dataset=DE1/PWI/B_H&start=1981-09-16T02:19Z&stop=1981-09-17T19:24Z",
-            "interval": 300000,
-            "testName": "data",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": true,
-              "firstByte": 2000,
-              "total": 4000,
-              "download": 2000,
-              "bodyRegExp": [
-                "1981-09-16T02:19Z,1981-09-16T09:10Z,154,https://cdaweb.gsfc.nasa.gov/pub/pre_generated_plots/de/pwi/1981/de1_pwi_0154_19810916_0219_B-H.png,de1_pwi_0154_19810916_0219_B-H.png",
-                ""
-              ]
-            }
-          },
-          "old_value": {
-            "emailAlerts": true,
-            "emailAlertsTo": "rweigel@gmu.edu",
-            "emailThreshold": 2,
-            "url": "http://hapi-server.org/servers/TestData3.2/hapi/catalog",
-            "interval": 601000,
-            "testName": "catalog",
-            "tests": {
-              "lengthChanged": true,
-              "statusCode": 200,
-              "md5Changed": false,
-              "firstByte": 1000,
-              "total": 2000,
-              "download": 1000
-            }
-          }
-        }
-      }
-    }
+    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
@@ -849,6 +452,6 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-29T22:53:24Z"
+    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
   }
 ]

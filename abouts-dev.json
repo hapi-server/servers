@@ -1,61 +1,5 @@
 [
   {
-    "x_url": "https://supermag.jhuapl.edu/hapi",
-    "id": "SuperMAG",
-    "title": "SuperMAG (dev version)",
-    "contact": "Sandy Antunes",
-    "contactID": "Sandy.Antunes@jhuapl.edu",
-    "x_SPASE": {
-      "PersonID": "spase://SMWG/Person/Sandy.Antunes",
-      "RepositoryID": "spase://SMWG/Repository/JHU_APL"
-    },
-    "dataTest": {
-      "name": "Ping Test",
-      "query": {
-        "dataset": "indices_all",
-        "start": "2018-01-18T00:00Z",
-        "stop": "2018-01-19T00:00Z",
-        "parameters": "SML"
-      }
-    },
-    "x_URLWatcher": [
-      {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
-        "emailThreshold": 2,
-        "url": "https://supermag.jhuapl.edu/hapi",
-        "interval": 600000,
-        "testName": "landing",
-        "tests": {
-          "lengthChanged": true,
-          "statusCode": 200,
-          "md5Changed": false,
-          "firstByte": 1000,
-          "total": 2000,
-          "download": 1000
-        }
-      },
-      {
-        "emailAlerts": true,
-        "emailAlertsTo": "rweigel@gmu.edu",
-        "emailThreshold": 2,
-        "url": "https://supermag.jhuapl.edu/hapi/catalog",
-        "interval": 601000,
-        "testName": "catalog",
-        "tests": {
-          "lengthChanged": true,
-          "statusCode": 200,
-          "md5Changed": false,
-          "firstByte": 1000,
-          "total": 2000,
-          "download": 1000
-        }
-      }
-    ],
-    "x_LastUpdateAttempt": "2026-12-30T16:05:51Z",
-    "x_LastUpdateError": "Expecting value: line 2 column 7 (char 7)"
-  },
-  {
     "x_url": "http://rweigel.dynu.net/servers/PSWS/hapi",
     "id": "PSWS",
     "title": "PSWS (dev)",
@@ -99,7 +43,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-30T16:05:54Z",
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
     "x_LastUpdateError": "HTTPConnectionPool(host='rweigel.dynu.net', port=80): Max retries exceeded with url: /servers/PSWS/hapi/about (Caused by ResponseError('too many 503 error responses'))"
   },
   {
@@ -151,7 +95,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   },
   {
     "x_url": "https://jfaden.net/HapiServerDemo/hapi",
@@ -203,7 +147,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/esac/hapi",
@@ -257,7 +201,7 @@
       "message": "OK request successful"
     },
     "x_modificationDate": "2026-03-30T17:08:04.921Z",
-    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   },
   {
     "x_url": "https://cottagesystems.com/server/cdaweb/hapi",
@@ -312,6 +256,6 @@
     },
     "x_modificationDate": "2026-10-08T11:28:30.461Z",
     "x_buildTime": "2026-11-10T17:51:08Z",
-    "x_LastUpdateAttempt": "2026-12-30T16:05:55Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   }
 ]

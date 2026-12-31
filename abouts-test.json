@@ -40,11 +40,17 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-30T16:05:58Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='hapi-server.org', port=443): Max retries exceeded with url: /servers-dev/URLWatcher/hapi/about (Caused by ResponseError('too many 503 error responses'))",
-    "x_LastChange": "2026-12-30T16:05:58Z",
+    "title": "Serve URLWatcher data from https://hapi-server.org/urlwatcher",
+    "HAPI": "3.1",
+    "contact": "rweigel@gmu.edu",
+    "status": {
+      "code": 1200,
+      "message": "OK"
+    },
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
+    "x_LastChange": "2026-12-31T16:05:54Z",
     "x_LastChangeDiff": {
-      "dictionary_item_removed": [
+      "dictionary_item_added": [
         "root['title']",
         "root['HAPI']",
         "root['contact']",
@@ -113,7 +119,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-30T16:05:58Z",
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about"
   },
   {
@@ -177,7 +183,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-30T16:05:58Z",
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about"
   },
   {
@@ -246,7 +252,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -314,7 +320,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -382,7 +388,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
@@ -452,6 +458,6 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-30T16:05:59Z"
+    "x_LastUpdateAttempt": "2026-12-31T16:05:55Z"
   }
 ]

@@ -47,16 +47,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
-    "x_LastChange": "2026-12-31T16:05:54Z",
-    "x_LastChangeDiff": {
-      "dictionary_item_added": [
-        "root['title']",
-        "root['HAPI']",
-        "root['contact']",
-        "root['status']"
-      ]
-    }
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData2.0/hapi",
@@ -119,7 +110,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.0/hapi/about"
   },
   {
@@ -183,7 +174,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z",
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/TestData2.1/hapi/about"
   },
   {
@@ -252,7 +243,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.1/hapi",
@@ -320,7 +311,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.2/hapi",
@@ -388,7 +379,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-31T16:05:54Z"
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z"
   },
   {
     "x_url": "http://hapi-server.org/servers/TestData3.3/hapi",
@@ -458,6 +449,6 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2026-12-31T16:05:55Z"
+    "x_LastUpdateAttempt": "2027-01-01T16:05:57Z"
   }
 ]

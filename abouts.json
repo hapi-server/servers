@@ -92,8 +92,8 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:41Z",
-    "x_LastUpdateError": "HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443) at 0x7fc7c0ae6cb0>, 'Connection to cdaweb.gsfc.nasa.gov timed out. (connect timeout=10)'))"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:49Z",
+    "x_LastUpdateError": "HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/about (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443) at 0x7faec07e6cb0>, 'Connection to cdaweb.gsfc.nasa.gov timed out. (connect timeout=10)'))"
   },
   {
     "x_url": "http://hapi-server.org/servers/SSCWeb/hapi",
@@ -191,7 +191,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:42Z",
+    "x_LastUpdateAttempt": "2027-01-02T16:05:50Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: http://hapi-server.org/servers/SSCWeb/hapi/about"
   },
   {
@@ -243,7 +243,7 @@
       "message": "OK"
     },
     "citation": "https://cedar.openmadrigal.org",
-    "x_LastUpdateAttempt": "2027-01-01T16:05:42Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:51Z"
   },
   {
     "x_url": "https://amda.irap.omp.eu/service/hapi",
@@ -306,7 +306,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:47Z",
+    "x_LastUpdateAttempt": "2027-01-02T16:05:55Z",
     "x_LastUpdateError": "HTTPSConnectionPool(host='amda.irap.omp.eu', port=443): Max retries exceeded with url: /service/hapi/about (Caused by ResponseError('too many 503 error responses'))"
   },
   {
@@ -378,7 +378,7 @@
       "message": "OK request successful"
     },
     "x_buildTime": "2024-03-12T07:42:00",
-    "x_LastUpdateAttempt": "2027-01-01T16:05:47Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:56Z"
   },
   {
     "x_url": "https://iswa.gsfc.nasa.gov/hapi",
@@ -432,7 +432,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:47Z",
+    "x_LastUpdateAttempt": "2027-01-02T16:05:56Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: https://iswa.gsfc.nasa.gov/hapi/about"
   },
   {
@@ -502,7 +502,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2027-01-01T16:05:48Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:56Z"
   },
   {
     "x_url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi",
@@ -567,7 +567,7 @@
       "code": 1200,
       "message": "ok"
     },
-    "x_LastUpdateAttempt": "2027-01-01T16:05:49Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:57Z"
   },
   {
     "x_url": "https://api.phys.ucalgary.ca/hapi",
@@ -618,7 +618,7 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2027-01-01T16:05:50Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:58Z"
   },
   {
     "x_url": "https://www.ncei.noaa.gov/cloud-access/space-weather-portal/api/v1/hapi",
@@ -669,7 +669,7 @@
       "message": "OK"
     },
     "description": "Space weather data from NOAA platforms.",
-    "x_LastUpdateAttempt": "2027-01-01T16:05:50Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:59Z"
   },
   {
     "x_url": "https://wdcapi.bgs.ac.uk/hapi",
@@ -729,7 +729,7 @@
       "message": "OK"
     },
     "description": "Web API for the WDC at Edinburgh datasets. Data is offered at cadences of: minute, hour, day, month and year. K-index data is also available. Data are delivered on a best-quality basis, and converted on-the-fly to the requested orientation and file format. All data are definitive.",
-    "x_LastUpdateAttempt": "2027-01-01T16:05:51Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:05:59Z"
   },
   {
     "x_url": "https://lasp.colorado.edu/lisird/hapi",
@@ -792,7 +792,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:51Z",
+    "x_LastUpdateAttempt": "2027-01-02T16:06:00Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: https://lasp.colorado.edu/lisird/hapi/about"
   },
   {
@@ -844,7 +844,8 @@
       "code": 1200,
       "message": "OK"
     },
-    "x_LastUpdateAttempt": "2027-01-01T16:05:52Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:06:45Z",
+    "x_LastUpdateError": "HTTPSConnectionPool(host='wdc.kugi.kyoto-u.ac.jp', port=443): Max retries exceeded with url: /hapi/about (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='wdc.kugi.kyoto-u.ac.jp', port=443): Read timed out. (read timeout=10)\"))"
   },
   {
     "x_url": "https://hapi.spaceweather.knmi.nl/hapi",
@@ -906,7 +907,7 @@
       "code": 1200,
       "message": "HAPI 1200: OK"
     },
-    "x_LastUpdateAttempt": "2027-01-01T16:05:52Z"
+    "x_LastUpdateAttempt": "2027-01-02T16:06:45Z"
   },
   {
     "x_url": "https://api.helioviewer.org/hapi/Helioviewer/hapi",
@@ -960,7 +961,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:53Z",
+    "x_LastUpdateAttempt": "2027-01-02T16:06:46Z",
     "x_LastUpdateError": "404 Client Error: Not Found for url: https://api.helioviewer.org/hapi/Helioviewer/hapi/about"
   },
   {
@@ -1024,7 +1025,7 @@
         }
       }
     ],
-    "x_LastUpdateAttempt": "2027-01-01T16:05:53Z",
+    "x_LastUpdateAttempt": "2027-01-02T16:06:46Z",
     "x_LastUpdateError": "Expecting value: line 1 column 1 (char 0)"
   }
 ]
